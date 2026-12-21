@@ -1,5 +1,6 @@
 using OLGABOS.App.Domain;
 using OLGABOS.App.Services;
+using Xunit;
 
 namespace OLGABOS.Tests;
 
