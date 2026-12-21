@@ -39,7 +39,7 @@
 
           <ScrollViewer Grid.Row="2">
             <StackPanel Spacing="6">
-              <Grid ColumnDefinitions="36,2*,*,*,Auto" ColumnSpacing="8" Margin="0,0,0,4">
+              <Grid ColumnDefinitions="28,2*,*,*,Auto" ColumnSpacing="8" Margin="0,0,0,4">
                 <TextBlock Grid.Column="1" Text="Название зоны" FontWeight="SemiBold"/>
                 <TextBlock Grid.Column="2" Text="Подвод, м" FontWeight="SemiBold"/>
                 <TextBlock Grid.Column="3" Text="ЧЭ в зоне, м" FontWeight="SemiBold"/>
@@ -48,8 +48,8 @@
               <ItemsControl ItemsSource="{Binding Zones}">
                 <ItemsControl.ItemTemplate>
                   <DataTemplate x:DataType="vm:ZoneRowViewModel">
-                    <Grid ColumnDefinitions="36,2*,*,*,Auto" ColumnSpacing="8" Margin="0,2">
-                      <TextBlock Text="{Binding $parent[ItemsControl].((ItemsControl)DataContext).Zones.IndexOf($self), StringFormat='{}{0}'}" VerticalAlignment="Center"/>
+                    <Grid ColumnDefinitions="28,2*,*,*,Auto" ColumnSpacing="8" Margin="0,2">
+                      <TextBlock Text="•" VerticalAlignment="Center" Foreground="#667085"/>
                       <TextBox Grid.Column="1" Text="{Binding Name}" />
                       <TextBox Grid.Column="2" Text="{Binding LeadLength}" />
                       <TextBox Grid.Column="3" Text="{Binding ZoneLength}" />

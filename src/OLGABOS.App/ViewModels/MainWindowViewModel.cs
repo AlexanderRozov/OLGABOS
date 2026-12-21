@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Windows.Input;
 using OLGABOS.App.Domain;
 using OLGABOS.App.Services;
+using Algorithm = OLGABOS.App.Domain.BaseAlgorithm;
 
 namespace OLGABOS.App.ViewModels;
 
@@ -100,9 +101,7 @@ public sealed class MainWindowViewModel : ObservableObject
             ParseLength(z.ZoneLength),
             z.IsEnabled)).ToArray();
 
-        var algorithm = Enum.TryParse<BaseAlgorithm>(BaseAlgorithm, out var parsed)
-            ? parsed
-            : Domain.BaseAlgorithm.B;
+        var algorithm = _baseAlgorithm == "В" ? Algorithm.V : Algorithm.B;
 
         Result = _calculationService.Calculate(new CalculationInput(
             algorithm,
