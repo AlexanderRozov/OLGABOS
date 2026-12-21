@@ -12,7 +12,7 @@ public sealed class MainWindowViewModel : ObservableObject
     private bool _hasExtinguishing;
     private bool _hasSmokeExhaustControl;
     private string _baseAlgorithm = "Б";
-    private string _status = "Введите зоны и длины. Расчёт обновляется автоматически.";
+    private string _status = "Добавьте контролируемые зоны и укажите длины.";
     private CalculationResult? _result;
 
     public MainWindowViewModel()
@@ -20,11 +20,7 @@ public sealed class MainWindowViewModel : ObservableObject
         Zones = new System.Collections.ObjectModel.ObservableCollection<ZoneRowViewModel>();
         AddZoneCommand = new RelayCommand(AddZone);
         RemoveLastZoneCommand = new RelayCommand(RemoveLastZone);
-
-        for (var i = 1; i <= 30; i++)
-            AddZone($"ЗКСПС {i}", "0", "500", true);
-
-        Recalculate();
+        AddZone("ЗКСПС 1", "0", "0", true);
     }
 
     public System.Collections.ObjectModel.ObservableCollection<ZoneRowViewModel> Zones { get; }

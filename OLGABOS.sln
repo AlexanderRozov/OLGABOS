@@ -4,6 +4,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OLGABOS.App", "src\OLGABOS.App\OLGABOS.App.csproj", "{8C95C5F0-9DCE-4C2A-95A5-2CBB7C0B41AA}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OLGABOS.Tests", "tests\OLGABOS.Tests\OLGABOS.Tests.csproj", "{A65F0C21-4C79-48D7-9A34-7A41D5B5C7A2}"
+EndProject
 Global
   GlobalSection(SolutionConfigurationPlatforms) = preSolution
     Debug|Any CPU = Debug|Any CPU
@@ -14,5 +16,9 @@ Global
     {8C95C5F0-9DCE-4C2A-95A5-2CBB7C0B41AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
     {8C95C5F0-9DCE-4C2A-95A5-2CBB7C0B41AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
     {8C95C5F0-9DCE-4C2A-95A5-2CBB7C0B41AA}.Release|Any CPU.Build.0 = Release|Any CPU
+    {A65F0C21-4C79-48D7-9A34-7A41D5B5C7A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {A65F0C21-4C79-48D7-9A34-7A41D5B5C7A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {A65F0C21-4C79-48D7-9A34-7A41D5B5C7A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {A65F0C21-4C79-48D7-9A34-7A41D5B5C7A2}.Release|Any CPU.Build.0 = Release|Any CPU
   EndGlobalSection
 EndGlobal
